@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Boutique Afrique Style : mode africaine moderne, robes wax, bogolan, bijoux et accessoires.">
+  <title>Boutique Afrique Style - Mode africaine moderne</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/accueil.css">
+</head>
+<body>
+  <div class="annonce">🚚 Livraison gratuite dès 50 000 FCFA · 💵 Paiement à la livraison</div>
+  <header class="s-entete">
+    <nav class="s-barre">
+      <a class="s-logo" href="index.html"><b>AS</b><span> AFRIQUE STYLE</span></a>
+      <form class="s-recherche" action="catalogue.html">
+        <input type="search" name="q" placeholder="Rechercher robe, bijoux, sac...">
+        <button aria-label="Rechercher">🔍</button>
+      </form>
+      <div class="s-liens">
+        <a class="actif" href="index.html">Accueil</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a class="s-panier" href="catalogue.html" aria-label="Panier">🛒<b id="badge">0</b></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div id="piste" class="hero-piste">
+        <div class="hero-slide h1" data-emoji="👗">
+          <small>NOUVELLE COLLECTION</small>
+          <h1>La mode africaine, version moderne</h1>
+          <p>Robes wax, bogolan et pagnes jusqu'à -40 %.</p>
+          <a class="btn" href="catalogue.html">Découvrir la collection</a>
+        </div>
+        <div class="hero-slide h2" data-emoji="📿">
+          <small>BIJOUX &amp; ACCESSOIRES</small>
+          <h2>Brillez à chaque occasion</h2>
+          <p>Colliers, bracelets et sacs dès 2 000 FCFA.</p>
+          <a class="btn" href="catalogue.html">Voir les bijoux</a>
+        </div>
+        <div class="hero-slide h3" data-emoji="🚚">
+          <small>LIVRAISON GRATUITE</small>
+          <h2>Dès 50 000 FCFA d'achat</h2>
+          <p>Paiement à la livraison, retours faciles.</p>
+          <a class="btn" href="catalogue.html">J'en profite</a>
+        </div>
+      </div>
+      <div id="points" class="hero-points"></div>
+    </section>
+
+    <section class="avantages">
+      <div><b>🚚</b>Livraison gratuite</div>
+      <div><b>↩️</b>Retour facile</div>
+      <div><b>💵</b>Paiement à la livraison</div>
+      <div><b>⭐</b>Satisfaction garantie</div>
+    </section>
+
+    <section class="bloc reveal">
+      <div class="bloc-tete"><h2>Nos catégories</h2><a href="catalogue.html">Tout voir ›</a></div>
+      <div class="cats">
+        <a class="cat" href="catalogue.html"><i style="--c:#f9c6d0">👗</i>Femme</a>
+        <a class="cat" href="catalogue.html"><i style="--c:#c6d8f9">👔</i>Homme</a>
+        <a class="cat" href="catalogue.html"><i style="--c:#fde8a8">🧸</i>Enfants</a>
+        <a class="cat" href="catalogue.html"><i style="--c:#d9d2c5">👟</i>Chaussures</a>
+        <a class="cat" href="catalogue.html"><i style="--c:#f7e3a1">📿</i>Bijoux</a>
+        <a class="cat" href="catalogue.html"><i style="--c:#d4e8d0">👜</i>Accessoires</a>
+      </div>
+    </section>
+
+    <section class="bloc reveal">
+      <div class="flash">
+        <div class="bloc-tete">
+          <h2>⚡ Ventes flash</h2>
+          <div class="chrono"><span>Fin dans</span><b id="h">00</b>:<b id="m">00</b>:<b id="s">00</b></div>
+        </div>
+        <div id="flash" class="defile"></div>
+      </div>
+    </section>
+
+    <section class="bloc duo reveal">
+      <a class="promo-bloc p1" data-emoji="👗" href="catalogue.html"><h3>Robes wax</h3><p>Jusqu'à -40 %</p></a>
+      <a class="promo-bloc p2" data-emoji="👔" href="catalogue.html"><h3>Mode homme</h3><p>Nouveautés de la semaine</p></a>
+    </section>
+
+    <section class="bloc reveal">
+      <div class="bloc-tete"><h2>🔥 Tendances</h2><a href="catalogue.html">Voir plus ›</a></div>
+      <div id="tendances" class="prod-grille"></div>
+    </section>
+
+    <section class="bloc reveal">
+      <div class="bloc-tete"><h2>Ils nous font confiance</h2></div>
+      <div class="avis">
+        <blockquote>« Robe magnifique, tissu de qualité et livraison rapide. Je recommande ! »<cite>⭐⭐⭐⭐⭐ Aminata, Abidjan</cite></blockquote>
+        <blockquote>« Le boubou est exactement comme sur la photo. Très satisfait de mon achat. »<cite>⭐⭐⭐⭐⭐ Moussa, Bamako</cite></blockquote>
+        <blockquote>« Beaux bijoux à petit prix, emballage soigné. Je recommande. »<cite>⭐⭐⭐⭐⭐ Fatou, Dakar</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="bloc reveal">
+      <div class="news">
+        <h2>-10 % sur votre première commande</h2>
+        <p>Inscrivez-vous pour recevoir nos offres exclusives.</p>
+        <form id="news">
+          <input type="email" placeholder="Votre adresse email" required>
+          <button>S'inscrire</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="pied-grille">
+      <div><h4>Afrique Style</h4><p>La mode africaine moderne, livrée chez vous.</p></div>
+      <div><h4>Boutique</h4><a href="catalogue.html">Femme</a><a href="catalogue.html">Homme</a><a href="catalogue.html">Enfants</a></div>
+      <div><h4>Aide</h4><a href="contact.html">Nous contacter</a><a href="contact.html">Livraison</a><a href="contact.html">Retours</a></div>
+      <div><h4>Paiement</h4><p>💵 À la livraison<br>📱 Mobile Money<br>💳 Carte bancaire</p></div>
+    </div>
+    <div class="pied-bas">&copy; 2026 Boutique Afrique Style · Projet Labo Academy</div>
+  </footer>
+
+  <nav class="s-bas">
+    <a class="actif" href="index.html">🏠<br>Accueil</a>
+    <a href="catalogue.html">🛍️<br>Boutique</a>
+    <a href="catalogue.html">🛒<br>Panier</a>
+    <a href="contact.html">✉️<br>Contact</a>
+  </nav>
+  <div id="toast" class="toast"></div>
+  <script src="js/accueil.js"></script>
+</body>
+</html>
