@@ -69,10 +69,11 @@ try {
   $("badge").textContent = Object.values(panier).reduce((a, b) => a + b, 0);
 } catch (e) {}
 
+
+});
 const obs = new IntersectionObserver((entrees) => {
   entrees.forEach((e) => {
     if (e.isIntersecting) { e.target.classList.add("visible"); obs.unobserve(e.target); }
   });
 }, { threshold: 0.1 });
 document.querySelectorAll(".reveal").forEach((el) => obs.observe(el));
-});
