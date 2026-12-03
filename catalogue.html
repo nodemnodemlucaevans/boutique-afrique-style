@@ -8,30 +8,61 @@
   <link rel="stylesheet" href="css/catalogue.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="catalogue.html">Catalogue</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+  <header class="top">
+    <nav class="barre">
+      <a class="logo" href="index.html"><b>AS</b><span> AFRIQUE STYLE</span></a>
+      <div class="recherche"><input id="recherche" type="search" placeholder="Rechercher un article..."><span>🔍</span></div>
+      <div class="liens"><a href="index.html">Accueil</a><a class="actif" href="catalogue.html">Catalogue</a><a href="contact.html">Contact</a></div>
+      <button id="ouvrir-panier" class="icone" aria-label="Panier">🛒<b id="badge">0</b></button>
     </nav>
+    <div id="cats" class="cats"></div>
   </header>
   <main>
-    <h1>Catalogue</h1>
-    <p class="panier">Panier : <span id="compteur">0</span> article(s)</p>
-    <div class="grille">
-      <article class="produit"><div class="image">👗</div><h2>Robe wax</h2><p class="prix">25 000 FCFA</p><button class="ajouter">Ajouter au panier</button></article>
-      <article class="produit"><div class="image">👔</div><h2>Chemise bogolan</h2><p class="prix">18 000 FCFA</p><button class="ajouter">Ajouter au panier</button></article>
-      <article class="produit"><div class="image">👜</div><h2>Sac en raphia</h2><p class="prix">12 000 FCFA</p><button class="ajouter">Ajouter au panier</button></article>
-      <article class="produit"><div class="image">👒</div><h2>Chapeau tressé</h2><p class="prix">8 000 FCFA</p><button class="ajouter">Ajouter au panier</button></article>
-      <article class="produit"><div class="image">📿</div><h2>Collier perlé</h2><p class="prix">6 500 FCFA</p><button class="ajouter">Ajouter au panier</button></article>
-      <article class="produit"><div class="image">👟</div><h2>Sandales cuir</h2><p class="prix">15 000 FCFA</p><button class="ajouter">Ajouter au panier</button></article>
+    <section class="carrousel">
+      <div id="piste" class="piste">
+        <div class="slide s1"><h2>Nouvelle collection</h2><p>Jusqu'à -40 % sur la mode africaine</p></div>
+        <div class="slide s2"><h2>Livraison gratuite</h2><p>Dès 50 000 FCFA d'achat</p></div>
+        <div class="slide s3"><h2>Bijoux &amp; accessoires</h2><p>Dès 2 000 FCFA seulement</p></div>
+      </div>
+      <div id="points" class="points"></div>
+    </section>
+    <div class="avantages"><span>🚚 Livraison gratuite</span><span>↩️ Retour facile</span><span>💵 Paiement à la livraison</span><span>⭐ Satisfaction garantie</span></div>
+    <div class="flash"><span>⚡ Vente flash</span><span>Fin dans <b id="chrono">00:00:00</b></span></div>
+    <div id="onglets" class="onglets">
+      <button class="actif" data-onglet="tous">Pour vous</button>
+      <button data-onglet="nouveau">Nouveautés</button>
+      <button data-onglet="promo">Promos</button>
+      <select id="tri">
+        <option value="">Trier</option>
+        <option value="asc">Prix croissant</option>
+        <option value="desc">Prix décroissant</option>
+        <option value="note">Mieux notés</option>
+        <option value="vendus">Plus vendus</option>
+      </select>
     </div>
+    <p id="nb" class="nb"></p>
+    <div id="grille" class="grille"></div>
+    <div id="sentinelle"></div>
   </main>
+  <aside id="panier" class="panier">
+    <div class="p-tete"><h2>Mon panier</h2><button id="fermer-panier" aria-label="Fermer">✕</button></div>
+    <div id="livraison" class="livraison"></div>
+    <div id="p-liste"></div>
+    <div class="p-pied"><div class="total"><span>Total</span><strong id="p-total">0 FCFA</strong></div><button id="commander" class="commander">Commander</button></div>
+  </aside>
+  <div id="voile" class="voile"></div>
+  <div id="toast" class="toast"></div>
+  <button id="haut" class="haut" aria-label="Haut de page">↑</button>
   <footer>
     <p>&copy; 2026 Boutique Afrique Style</p>
   </footer>
+  <nav class="bas">
+    <a href="index.html">🏠<br>Accueil</a>
+    <a href="catalogue.html" class="actif">🛍️<br>Boutique</a>
+    <button id="bas-panier">🛒<br>Panier</button>
+    <a href="contact.html">✉️<br>Contact</a>
+  </nav>
+  <script src="js/produits.js"></script>
   <script src="js/catalogue.js"></script>
 </body>
 </html>
