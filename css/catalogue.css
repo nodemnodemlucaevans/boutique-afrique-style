@@ -1,0 +1,23 @@
+.panier { text-align: right; font-weight: bold; padding: 0 1rem; }
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+.produit {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+}
+.produit .image { font-size: 3rem; }
+.produit .prix { color: #b5541c; font-weight: bold; }
+.ajouter {
+  background: #b5541c;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
