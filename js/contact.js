@@ -58,4 +58,21 @@ $("nouveau").addEventListener("click", () => {
   $("compteur").textContent = "0";
   form.hidden = false;
   $("succes").hidden = true;
+  form.elements.message.addEventListener("input", () => {
+  const n = form.elements.message.value.length;
+  $("compteur").textContent = n;
+  $("compteur").parentElement.classList.toggle("limite", n > 500);
+});
+
+try {
+  const panier = JSON.parse(localStorage.getItem("panier")) || {};
+  $("badge").textContent = Object.values(panier).reduce((a, b) => a + b, 0);
+} catch (e) {}
+
+const obs = new IntersectionObserver((entrees) => {
+  entrees.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add("visible"); obs.unobserve(e.target); }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll(".reveal").forEach((el) => obs.observe(el));
 });
