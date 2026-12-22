@@ -85,3 +85,17 @@ footer { text-align: center; padding: 1rem; color: #777; font-size: .8rem; }
 @media (min-width: 600px) { .grille { grid-template-columns: repeat(3, 1fr); gap: .8rem; } .logo span { display: inline; } .liens { display: flex; } }
 @media (min-width: 900px) { .grille { grid-template-columns: repeat(4, 1fr); } .bas { display: none; } body { padding-bottom: 0; } .toast { bottom: 24px; } .haut { bottom: 24px; } .slide { min-height: 240px; } .slide h2 { font-size: 2.2rem; } }
 @media (min-width: 1200px) { .grille { grid-template-columns: repeat(5, 1fr); } }
+.ic { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -.2em; flex: none; }
+.recherche span { display: grid; place-items: center; color: #fff; }
+.icone .ic { width: 26px; height: 26px; }
+.avantages .ic { color: var(--accent); margin-right: .2rem; }
+.flash .ic { fill: currentColor; }
+.bas .ic { display: block; width: 22px; height: 22px; margin: 0 auto 2px; }
+.bas br { display: none; }
+.coeur .ic { width: 16px; height: 16px; vertical-align: middle; }
+.coeur.on .ic { fill: currentColor; }
+.plus .ic { width: 20px; height: 20px; }
+.note .ic { width: 13px; height: 13px; fill: #f5a623; stroke: #f5a623; vertical-align: -.1em; }
+.visuel .ph .ic { width: 2.6rem; height: 2.6rem; opacity: .35; }
+.haut .ic, .p-tete .ic { width: 22px; height: 22px; }
+.mini { object-fit: cover; }

@@ -16,6 +16,6 @@ const ICONES = {
   check: '<polyline points="20 6 9 17 4 12"/>'
 };
 function ic(nom) {
-  return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">' + (ICONES[nom] || "") + "</svg>";
+  return '<svg class="ic" width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONES[nom] || "") + "</svg>";
 }
 document.querySelectorAll("[data-i]").forEach((el) => { el.innerHTML = ic(el.dataset.i); });

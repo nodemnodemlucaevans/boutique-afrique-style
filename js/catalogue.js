@@ -21,17 +21,17 @@ function carte(p, i) {
   const r = p.ancien ? Math.round((1 - p.prix / p.ancien) * 100) : 0;
   const v = p.vendus >= 1000 ? (p.vendus / 1000).toFixed(1) + "k+" : p.vendus + "+";
   return `<article class="carte" style="--i:${i}">
-    <div class="visuel" style="--c:${p.couleur}">${p.emoji}
+    <div class="visuel" style="--c:${p.couleur}"><span class="ph">${ic("bag")}</span>
       <img src="${p.image}" alt="${p.nom}" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
       ${r ? `<span class="promo">-${r}%</span>` : ""}${p.nouveau ? `<span class="nouveau">NEW</span>` : ""}
-      <button class="coeur ${favoris[p.id] ? "on" : ""}" data-coeur="${p.id}" aria-label="Favori">♥</button>
-      <button class="plus" data-ajout="${p.id}" aria-label="Ajouter au panier">+</button>
+      <button class="coeur ${favoris[p.id] ? "on" : ""}" data-coeur="${p.id}" aria-label="Favori">${ic("heart")}</button>
+      <button class="plus" data-ajout="${p.id}" aria-label="Ajouter au panier">${ic("plus")}</button>
     </div>
     <div class="infos"><h3>${p.nom}</h3>
       ${p.vendus > 6000 ? '<div class="best">#1 BEST-SELLER</div>' : ""}
       <div class="vendus">${v} vendus</div>
       <div><span class="prix">${fmt(p.prix)}</span>${p.ancien ? `<span class="ancien">${fmt(p.ancien)}</span>` : ""}</div>
-      <div class="note">★ ${p.note}</div></div></article>`;
+      <div class="note">${ic("star")} ${p.note}</div></div></article>`;
 }
 
 function afficher(reset) {
@@ -57,7 +57,7 @@ function majPanier() {
   const html = Object.keys(panier).map((id) => {
     const p = PRODUITS.find((x) => x.id == id), q = panier[id];
     total += p.prix * q; nb += q;
-    return `<div class="ligne"><span class="mini" style="background:${p.couleur}">${p.emoji}</span>
+    return `<div class="ligne"><img class="mini" src="${p.image}" alt="" style="background:${p.couleur}" onerror="this.style.visibility='hidden'">
       <div>${p.nom}<br><b class="prix">${fmt(p.prix)}</b></div>
       <span><button data-id="${id}" data-d="-1">−</button> ${q} <button data-id="${id}" data-d="1">+</button></span></div>`;
   }).join("");
@@ -65,7 +65,7 @@ function majPanier() {
   $("p-total").textContent = fmt(total);
   $("badge").textContent = nb;
   const reste = SEUIL - total;
-  $("livraison").innerHTML = (reste > 0 ? `Plus que <b>${fmt(reste)}</b> pour la livraison gratuite` : "🎉 Livraison gratuite !")
+  $("livraison").innerHTML = (reste > 0 ? `Plus que <b>${fmt(reste)}</b> pour la livraison gratuite` : ic("check") + " Livraison gratuite !")
     + `<div class="barre-l"><i style="width:${Math.min(100, total / SEUIL * 100)}%"></i></div>`;
 }
 

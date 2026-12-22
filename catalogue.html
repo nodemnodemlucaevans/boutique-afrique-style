@@ -11,9 +11,9 @@
   <header class="top">
     <nav class="barre">
       <a class="logo" href="index.html"><b>AS</b><span> AFRIQUE STYLE</span></a>
-      <div class="recherche"><input id="recherche" type="search" placeholder="Rechercher un article..."><span>🔍</span></div>
+      <div class="recherche"><input id="recherche" type="search" placeholder="Rechercher un article..."><span><i data-i="search"></i></span></div>
       <div class="liens"><a href="index.html">Accueil</a><a class="actif" href="catalogue.html">Catalogue</a><a href="contact.html">Contact</a></div>
-      <button id="ouvrir-panier" class="icone" aria-label="Panier">🛒<b id="badge">0</b></button>
+      <button id="ouvrir-panier" class="icone" aria-label="Panier"><i data-i="cart"></i><b id="badge">0</b></button>
     </nav>
     <div id="cats" class="cats"></div>
   </header>
@@ -26,8 +26,8 @@
       </div>
       <div id="points" class="points"></div>
     </section>
-    <div class="avantages"><span>🚚 Livraison gratuite</span><span>↩️ Retour facile</span><span>💵 Paiement à la livraison</span><span>⭐ Satisfaction garantie</span></div>
-    <div class="flash"><span>⚡ Vente flash</span><span>Fin dans <b id="chrono">00:00:00</b></span></div>
+    <div class="avantages"><span><i data-i="truck"></i> Livraison gratuite</span><span><i data-i="return"></i> Retour facile</span><span><i data-i="pay"></i> Paiement à la livraison</span><span><i data-i="star"></i> Satisfaction garantie</span></div>
+    <div class="flash"><span><i data-i="zap"></i> Vente flash</span><span>Fin dans <b id="chrono">00:00:00</b></span></div>
     <div id="onglets" class="onglets">
       <button class="actif" data-onglet="tous">Pour vous</button>
       <button data-onglet="nouveau">Nouveautés</button>
@@ -45,24 +45,25 @@
     <div id="sentinelle"></div>
   </main>
   <aside id="panier" class="panier">
-    <div class="p-tete"><h2>Mon panier</h2><button id="fermer-panier" aria-label="Fermer">✕</button></div>
+    <div class="p-tete"><h2>Mon panier</h2><button id="fermer-panier" aria-label="Fermer"><i data-i="close"></i></button></div>
     <div id="livraison" class="livraison"></div>
     <div id="p-liste"></div>
     <div class="p-pied"><div class="total"><span>Total</span><strong id="p-total">0 FCFA</strong></div><button id="commander" class="commander">Commander</button></div>
   </aside>
   <div id="voile" class="voile"></div>
   <div id="toast" class="toast"></div>
-  <button id="haut" class="haut" aria-label="Haut de page">↑</button>
+  <button id="haut" class="haut" aria-label="Haut de page"><i data-i="up"></i></button>
   <footer>
     <p>&copy; 2026 Boutique Afrique Style</p>
   </footer>
   <nav class="bas">
-    <a href="index.html">🏠<br>Accueil</a>
-    <a href="catalogue.html" class="actif">🛍️<br>Boutique</a>
-    <button id="bas-panier">🛒<br>Panier</button>
-    <a href="contact.html">✉️<br>Contact</a>
+    <a href="index.html"><i data-i="home"></i><br>Accueil</a>
+    <a href="catalogue.html" class="actif"><i data-i="bag"></i><br>Boutique</a>
+    <button id="bas-panier"><i data-i="cart"></i><br>Panier</button>
+    <a href="contact.html"><i data-i="mail"></i><br>Contact</a>
   </nav>
   <script src="js/produits.js"></script>
+  <script src="js/icones.js"></script>
   <script src="js/catalogue.js"></script>
 </body>
 </html>
