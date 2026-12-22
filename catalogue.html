@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogue - Boutique Afrique Style</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/catalogue.css?v=12">
+</head>
+<body>
+  <header class="top">
+    <nav class="barre">
+      <a class="logo" href="index.html"><b>AS</b><span> AFRIQUE STYLE</span></a>
+      <div class="recherche"><input id="recherche" type="search" placeholder="Rechercher un article..."><span><i data-i="search"></i></span></div>
+      <div class="liens"><a href="index.html">Accueil</a><a class="actif" href="catalogue.html">Catalogue</a><a href="contact.html">Contact</a></div>
+      <button id="ouvrir-panier" class="icone" aria-label="Panier"><i data-i="cart"></i><b id="badge">0</b></button>
+    </nav>
+    <div id="cats" class="cats"></div>
+  </header>
+  <main>
+    <section class="carrousel">
+      <div id="piste" class="piste">
+        <div class="slide s1"><h2>Nouvelle collection</h2><p>Jusqu'à -40 % sur la mode africaine</p></div>
+        <div class="slide s2"><h2>Livraison gratuite</h2><p>Dès 50 000 FCFA d'achat</p></div>
+        <div class="slide s3"><h2>Bijoux &amp; accessoires</h2><p>Dès 2 000 FCFA seulement</p></div>
+      </div>
+      <div id="points" class="points"></div>
+    </section>
+    <div class="avantages"><span><i data-i="truck"></i> Livraison gratuite</span><span><i data-i="return"></i> Retour facile</span><span><i data-i="pay"></i> Paiement à la livraison</span><span><i data-i="star"></i> Satisfaction garantie</span></div>
+    <div class="flash"><span><i data-i="zap"></i> Vente flash</span><span>Fin dans <b id="chrono">00:00:00</b></span></div>
+    <div id="onglets" class="onglets">
+      <button class="actif" data-onglet="tous">Pour vous</button>
+      <button data-onglet="nouveau">Nouveautés</button>
+      <button data-onglet="promo">Promos</button>
+      <select id="tri">
+        <option value="">Trier</option>
+        <option value="asc">Prix croissant</option>
+        <option value="desc">Prix décroissant</option>
+        <option value="note">Mieux notés</option>
+        <option value="vendus">Plus vendus</option>
+      </select>
+    </div>
+    <p id="nb" class="nb"></p>
+    <div id="grille" class="grille"></div>
+    <div id="sentinelle"></div>
+  </main>
+  <aside id="panier" class="panier">
+    <div class="p-tete"><h2>Mon panier</h2><button id="fermer-panier" aria-label="Fermer"><i data-i="close"></i></button></div>
+    <div id="livraison" class="livraison"></div>
+    <div id="p-liste"></div>
+    <div class="p-pied"><div class="total"><span>Total</span><strong id="p-total">0 FCFA</strong></div><button id="commander" class="commander">Commander</button></div>
+  </aside>
+  <div id="voile" class="voile"></div>
+  <div id="toast" class="toast"></div>
+  <button id="haut" class="haut" aria-label="Haut de page"><i data-i="up"></i></button>
+  <footer>
+    <p>&copy; 2026 Boutique Afrique Style</p>
+  </footer>
+  <nav class="bas">
+    <a href="index.html"><i data-i="home"></i><br>Accueil</a>
+    <a href="catalogue.html" class="actif"><i data-i="bag"></i><br>Boutique</a>
+    <button id="bas-panier"><i data-i="cart"></i><br>Panier</button>
+    <a href="contact.html"><i data-i="mail"></i><br>Contact</a>
+  </nav>
+  <script src="js/produits.js?v=12"></script>
+  <script>window.onerror=function(m,s,l){alert(m+" | "+String(s).split("/").pop()+":"+l)}</script>
+  <script src="js/icones.js?v=12"></script>
+  <script src="js/catalogue.js?v=12"></script>
+</body>
+</html>
