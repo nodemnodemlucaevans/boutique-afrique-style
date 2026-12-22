@@ -14,6 +14,7 @@ const CATEGORIES = {
     noms: ["Sac en raphia", "Chapeau tressé", "Foulard en soie", "Ceinture cuir", "Lunettes de soleil", "Pochette wax", "Turban", "Éventail", "Porte-monnaie"] }
 };
 
+const slug = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 let graine = 7;
 const alea = () => (graine = (graine * 16807) % 2147483647) / 2147483647;
 
@@ -26,7 +27,7 @@ Object.entries(CATEGORIES).forEach(([cat, c]) => {
     const remise = alea() < 0.6 ? [10, 15, 20, 30, 40][Math.floor(alea() * 5)] : 0;
     PRODUITS.push({
       id: id++, nom: nom + " " + variante, categorie: cat, emoji: c.emoji, couleur: c.couleur,
-      image: "images/" + cat.toLowerCase() + "-" + ((n++ % c.photos) + 1) + ".jpg",
+      image: "images/" + slug(nom + " " + variante) + ".jpg",
       prix: prix, ancien: remise ? Math.round(prix / (1 - remise / 100) / 500) * 500 : 0,
       note: +(4 + alea() * 0.9).toFixed(1), vendus: Math.floor(50 + alea() * 9000), nouveau: alea() < 0.25
     });
