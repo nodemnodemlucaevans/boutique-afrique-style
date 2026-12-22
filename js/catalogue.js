@@ -57,7 +57,7 @@ function majPanier() {
   const html = Object.keys(panier).map((id) => {
     const p = PRODUITS.find((x) => x.id == id), q = panier[id];
     total += p.prix * q; nb += q;
-    return `<div class="ligne"><img class="mini" src="${p.image}" alt="" style="background:${p.couleur}" onerror="this.style.visibility='hidden'">
+    return `<div class="ligne"><img class="mini" src="${p.image}" alt="${p.nom}" width="48" height="60">
       <div>${p.nom}<br><b class="prix">${fmt(p.prix)}</b></div>
       <span><button data-id="${id}" data-d="-1">−</button> ${q} <button data-id="${id}" data-d="1">+</button></span></div>`;
   }).join("");
